@@ -108,9 +108,7 @@ ProjetoAplicado04-DataScience-Mackenzie-2026/
 ## 🔗 Links do Projeto
 
 - 📓 **Notebook (Colab):** [Projeto_Aplicado_IV.ipynb](https://colab.research.google.com/github/GrupoMackenzie/ProjetoAplicado04-DataScience-Mackenzie-2026/blob/main/Projeto_Aplicado_IV.ipynb)
-- 🎥 **Vídeo de apresentação (YouTube):** [LINK DO VÍDEO]
-- 📊 **Slides da apresentação:** [LINK DOS SLIDES]
-- 📄 [Documento Entrega 01](docs/PA04_A1.pdf)
+- 🎥 **Vídeo de apresentação (YouTube):** [Projeto Aplicado IV - FlightSeries](https://youtu.be/n2XeGpXNEJw).
 - 🗂️ **Fonte dos dados:** [ANAC — Demanda e Oferta do Transporte Aéreo (descrição das variáveis)](https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/mercado-do-transporte-aereo/demanda-e-oferta/descricao-das-variaveis)
 
 ---
@@ -169,8 +167,8 @@ Este roadmap apresenta as principais fases do projeto e seus marcos importantes.
    - [x] Treinamento de modelos avançados de Aprendizado de Máquina
    - [x] Comparação de desempenho via métricas (MAE, RMSE, MAPE) e validação temporal
    - [x] Notebook final 100% executável e reprodutível
-   - [ ] Gravação e edição do vídeo de apresentação (5 a 10 min) para o YouTube
-   - [ ] Entrega Final e publicação dos resultados
+   - [x] Gravação e edição do vídeo de apresentação (5 a 10 min) para o YouTube
+   - [x] Entrega Final e publicação dos resultados
 
 ---
 
