@@ -109,6 +109,8 @@ ProjetoAplicado04-DataScience-Mackenzie-2026/
 
 - 📓 **Notebook (Colab):** [Projeto_Aplicado_IV.ipynb](https://colab.research.google.com/github/GrupoMackenzie/ProjetoAplicado04-DataScience-Mackenzie-2026/blob/main/Projeto_Aplicado_IV.ipynb)
 - 🎥 **Vídeo de apresentação (YouTube):** [Projeto Aplicado IV - FlightSeries](https://youtu.be/n2XeGpXNEJw).
+- 📊 **Slides da apresentação:** [PDF](https://github.com/GrupoMackenzie/ProjetoAplicado04-DataScience-Mackenzie-2026/blob/main/docs/FlightSeries%20%E2%80%93%20Apresenta%C3%A7%C3%A3o%20Final.pdf).
+- 📄 [Documento Entrega 01](docs/PA04_A4.pdf)
 - 🗂️ **Fonte dos dados:** [ANAC — Demanda e Oferta do Transporte Aéreo (descrição das variáveis)](https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/mercado-do-transporte-aereo/demanda-e-oferta/descricao-das-variaveis)
 
 ---
